@@ -1,7 +1,5 @@
 <div align="center">
 
-![AtomicLabs Banner](https://via.placeholder.com/1200x300/000000/00FF00?text=AtomicLabs)
-
 # 🚀 AtomicLabs
 
 ### Desarrolladores Apasionados, Soluciones Excepcionales
